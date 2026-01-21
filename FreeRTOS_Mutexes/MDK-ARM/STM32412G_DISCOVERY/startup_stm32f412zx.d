@@ -1,0 +1,1 @@
+stm32412g_discovery\startup_stm32f412zx.o: startup_stm32f412zx.s
